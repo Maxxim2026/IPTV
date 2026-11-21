@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Общие",Первый канал
-http://178.217.49.7/1/index.m3u8
+#EXTINF:-1 group-title="Федеральные",Первый канал
+https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 group-title="Федеральные",НТВ 
 https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
@@ -27,8 +27,8 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" group-title="Общие",ТВЦ
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="STS.ru@SD" group-title="Общие",СТС
-http://31.148.5.241/kanal_13/index.m3u8
+#EXTINF:-1 group-title="Федеральные",СТС
+https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 group-title="Развлечения",ТВ-3
 http://31.148.5.241/kanal_15/index.m3u8
@@ -67,10 +67,10 @@ https://vod.tuva.ru/kinotv/index.m3u8
 https://streaming.televizor-24-tochka.ru/live/44.m3u8
 
 #EXTINF:-1 group-title="Зарубежное кино",viju+ Megahit
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
+http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 
 #EXTINF:-1 group-title="Кино",viju TV1000 Русское
-http://46.53.200.153:7777/play/a01g/index.m3u8
+https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 group-title="Познавательные",Смотрим 100% Классика
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
@@ -79,7 +79,7 @@ https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 http://176.118.197.101/Retro/index.m3u8
 
 #EXTINF:-1 group-title="Кино",Мосфильм
-http://185.121.1.163:8083/Mosfilm/index.m3u8
+https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Kino1.ru@International" group-title="Кино",КИНО 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
