@@ -73,7 +73,7 @@ https://vod.tuva.ru/kinotv/index.m3u8
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 
 #EXTINF:-1 group-title="Кино",viju TV1000 Русское
-http://46.53.200.153:7777/play/a01g/index.m3u8
+https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv2
 
 #EXTINF:-1,Смотрим 100% Классика
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
@@ -81,14 +81,11 @@ https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 #EXTINF:-1,Смотрим 100% Праздник
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 
-#EXTINF:-1,Смотрим 100% Детское
-https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="Классика",Ретро
+http://176.118.197.101/Retro/index.m3u8
 
 #EXTINF:-1 tvg-id="Kino1.ru@International" group-title="Кино",КИНО 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
-
-#EXTINF:-1 group-title="Классика",Ретро
-http://176.118.197.101/Retro/index.m3u8
 
 #EXTINF:-1 group-title="Кино",Мосфильм
 http://185.121.1.163:8083/Mosfilm/index.m3u8
