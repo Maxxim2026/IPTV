@@ -30,17 +30,14 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" group-title="Общие",ТВЦ
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 group-title="Федеральные",СТС
-https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv2
+#EXTINF:-1 tvg-id="STS.ru@SD" group-title="Общие",СТС
+http://31.148.5.241/kanal_13/index.m3u8
 
 #EXTINF:-1 group-title="Развлечения",ТВ-3
 http://31.148.5.241/kanal_15/index.m3u8
 
 #EXTINF:-1 tvg-id="RENTV.ru@SD" group-title="Общие",РЕН ТВ
 http://185.23.80.23:8080/REN/index.m3u8
-
-#EXTINF:-1 group-title="Познавательные",История
-https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv2
 
 #EXTINF:-1 tvg-id="TNT.ru@SD" group-title="Общие",ТНТ
 http://31.148.5.241/kanal_19/index.m3u8
@@ -57,12 +54,6 @@ http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 group-title="Информация",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 
-#EXTINF:-1 group-title="Ретро",Ностальгия
-http://176.118.197.101/Nostalgiya/index.m3u8
-
-#EXTINF:-1 group-title="Развлечения",Время
-https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv2
-
 #EXTINF:-1 tvg-id="Domkino.ru@SD" group-title="Кино",Дом кино
 https://streaming.televizor-24-tochka.ru/live/44.m3u8
 
@@ -72,17 +63,11 @@ https://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="Зарубежное кино",viju+ Megahit
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 
-#EXTINF:-1 group-title="Кино",viju TV1000 Русское
-https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv2
-
 #EXTINF:-1,Смотрим 100% Классика
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 
 #EXTINF:-1,Смотрим 100% Праздник
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-
-#EXTINF:-1 group-title="Классика",Ретро
-http://176.118.197.101/Retro/index.m3u8
 
 #EXTINF:-1 tvg-id="Kino1.ru@International" group-title="Кино",КИНО 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
@@ -93,11 +78,9 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",МУЗ-ТВ
 http://31.148.5.241/kanal_20/index.m3u8
 
-#EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge Classic
-https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv2
-
 #EXTINF:-1 tvg-id="Muzyka1.ru@International" group-title="Музыка",МУЗЫКА 1 INTERNATIONAL
 https://kino-1.catcast.tv/content/37745/index.m3u8
 
 #EXTINF:-1 tvg-id="Muzyka2.ru@International" group-title="Музыка",МУЗЫКА 2 INTERNATIONAL
 https://kino-1.catcast.tv/content/37742/index.m3u8
+
