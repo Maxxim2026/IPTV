@@ -48,6 +48,9 @@ https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zh
 #EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Новости",МИР 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
+#EXTINF:-1 group-title="SPORT 🏆",Матч ТВ
+http://45.132.87.69:8080/match/index.m3u8
+
 #EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-logo="https://i.imgur.com/KPXMa3U.png" group-title="Общие",Пятый канал
 http://31.148.5.241/kanal_5/index.m3u8
 
@@ -59,6 +62,15 @@ https://streaming.televizor-24-tochka.ru/live/44.m3u8
 
 #EXTINF:-1 group-title="Кино",Кино ТВ
 https://vod.tuva.ru/kinotv/index.m3u8
+
+#EXTINF:-1 group-title="Tест-17-08",Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",TV 1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+
+#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",TV 1000 Action
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 
 #EXTINF:-1 group-title="Зарубежное кино",viju+ Megahit
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
@@ -72,6 +84,10 @@ https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru@International" group-title="Кино",КИНО 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
 
+#EXTINF:-1 group-title="Tube 🎯VPN",Кино и Жизнь
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
+
 #EXTINF:-1 group-title="Кино",Мосфильм
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 
@@ -83,4 +99,3 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 
 #EXTINF:-1 tvg-id="Muzyka2.ru@International" group-title="Музыка",МУЗЫКА 2 INTERNATIONAL
 https://kino-1.catcast.tv/content/37742/index.m3u8
-
